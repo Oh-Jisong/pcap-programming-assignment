@@ -1,0 +1,192 @@
+Device: eth0
+Start packet sniffing... Press Ctrl+C to stop.
+Filter: tcp port 80
+
+================ Packet Captured ================
+[Ethernet Header]
+Src MAC: 00:15:5d:1f:8b:bf
+Dst MAC: 00:15:5d:1f:84:a9
+
+[IP Header]
+Src IP: 172.28.104.13
+Dst IP: 104.20.23.154
+
+[TCP Header]
+Src Port: 59414
+Dst Port: 80
+
+[HTTP/Application Message]
+No Application Data
+=================================================
+
+================ Packet Captured ================
+[Ethernet Header]
+Src MAC: 00:15:5d:1f:84:a9
+Dst MAC: 00:15:5d:1f:8b:bf
+
+[IP Header]
+Src IP: 104.20.23.154
+Dst IP: 172.28.104.13
+
+[TCP Header]
+Src Port: 80
+Dst Port: 59414
+
+[HTTP/Application Message]
+No Application Data
+=================================================
+
+================ Packet Captured ================
+[Ethernet Header]
+Src MAC: 00:15:5d:1f:8b:bf
+Dst MAC: 00:15:5d:1f:84:a9
+
+[IP Header]
+Src IP: 172.28.104.13
+Dst IP: 104.20.23.154
+
+[TCP Header]
+Src Port: 59414
+Dst Port: 80
+
+[HTTP/Application Message]
+No Application Data
+=================================================
+
+================ Packet Captured ================
+[Ethernet Header]
+Src MAC: 00:15:5d:1f:8b:bf
+Dst MAC: 00:15:5d:1f:84:a9
+
+[IP Header]
+Src IP: 172.28.104.13
+Dst IP: 104.20.23.154
+
+[TCP Header]
+Src Port: 59414
+Dst Port: 80
+
+[HTTP/Application Message]
+Payload Length: 74 bytes
+Message:
+GET / HTTP/1.1
+Host: example.com
+User-Agent: curl/8.5.0
+Accept: */*
+
+
+=================================================
+
+================ Packet Captured ================
+[Ethernet Header]
+Src MAC: 00:15:5d:1f:84:a9
+Dst MAC: 00:15:5d:1f:8b:bf
+
+[IP Header]
+Src IP: 104.20.23.154
+Dst IP: 172.28.104.13
+
+[TCP Header]
+Src Port: 80
+Dst Port: 59414
+
+[HTTP/Application Message]
+No Application Data
+=================================================
+
+================ Packet Captured ================
+[Ethernet Header]
+Src MAC: 00:15:5d:1f:84:a9
+Dst MAC: 00:15:5d:1f:8b:bf
+
+[IP Header]
+Src IP: 104.20.23.154
+Dst IP: 172.28.104.13
+
+[TCP Header]
+Src Port: 80
+Dst Port: 59414
+
+[HTTP/Application Message]
+Payload Length: 868 bytes
+Message:
+HTTP/1.1 200 OK
+Date: Sun, 05 Jul 2026 11:17:25 GMT
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: cloudflare
+Last-Modified: Wed, 01 Jul 2026 17:52:37 GMT
+Allow: GET, HEAD
+Accept-Ranges: bytes
+Age: 1883
+Cf-Cache-Status: HIT
+CF-RAY: a165f68ff9cc16ab-KIX
+
+22f
+<!doctype html><html lang="en"><head><title>Example Domain</title><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width, initial-scale=1"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href="https://iana.org/domains/example">Learn more</a></p></div></body></html>
+
+
+=================================================
+
+================ Packet Captured ================
+[Ethernet Header]
+Src MAC: 00:15:5d:1f:84:a9
+Dst MAC: 00:15:5d:1f:8b:bf
+
+[IP Header]
+Src IP: 104.20.23.154
+Dst IP: 172.28.104.13
+
+[TCP Header]
+Src Port: 80
+Dst Port: 59414
+
+[HTTP/Application Message]
+Payload Length: 5 bytes
+Message:
+0
+
+
+=================================================
+
+================ Packet Captured ================
+[Ethernet Header]
+Src MAC: 00:15:5d:1f:8b:bf
+Dst MAC: 00:15:5d:1f:84:a9
+
+[IP Header]
+Src IP: 172.28.104.13
+Dst IP: 104.20.23.154
+
+[TCP Header]
+Src Port: 59414
+Dst Port: 80
+
+[HTTP/Application Message]
+No Application Data
+=================================================
+
+================ Packet Captured ================
+[Ethernet Header]
+Src MAC: 00:15:5d:1f:8b:bf
+Dst MAC: 00:15:5d:1f:84:a9
+
+[IP Header]
+Src IP: 172.28.104.13
+Dst IP: 104.20.23.154
+
+[TCP Header]
+Src Port: 59414
+Dst Port: 80
+
+[HTTP/Application Message]
+No Application Data
+=================================================
+
+================ Packet Captured ================
+[Ethernet Header]
+Src MAC: 00:15:5d:1f:8b:bf
+Dst MAC: 00:15:5d:1f:84:a9
+
+[IP Header]
